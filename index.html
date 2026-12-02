@@ -1,121 +1,657 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sudiksha Mathur | Legal Research & Publications | Nirma University</title>
-<meta name="description" content="Sudiksha Mathur is an first-year BBA LL.B. (Hons.) student at the Institute of Law, Nirma University, interested in corporate law, constitutional law, technology law, data privacy and legal research.">
-<meta name="author" content="Sudiksha Mathur">
-<style>
-:root{--ink:#172033;--muted:#657086;--accent:#8b5e34;--light:#f7f4ef;--line:#e7e1d8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
-a{color:inherit}.wrap{max-width:1050px;margin:auto;padding:0 28px}
-nav{border-bottom:1px solid var(--line);background:rgba(255,255,255,.97);position:sticky;top:0;z-index:5}
-.navin{height:68px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-family:Georgia,serif;font-size:21px;font-weight:700}
-.links a{text-decoration:none;margin-left:22px;color:var(--muted);font-size:14px}
-.hero{background:var(--light);padding:88px 0 78px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;color:var(--accent);font-weight:700}
-h1{font:700 clamp(44px,7vw,76px)/1.02 Georgia,serif;margin:15px 0}
-.hero p{font-size:19px;color:var(--muted);max-width:760px}
-.tag{display:inline-block;border:1px solid #d9cfc1;padding:8px 13px;border-radius:30px;margin:5px 5px 0 0;font-size:13px;background:#fff}
-section{padding:72px 0;border-bottom:1px solid var(--line)}
-h2{font:700 35px/1.2 Georgia,serif;margin:0 0 24px}
-h3{font:700 21px/1.3 Georgia,serif;margin:0 0 9px}
-.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.card{border:1px solid var(--line);padding:28px;border-radius:12px;background:#fff}
-.meta{font-size:13px;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.8px}
-.btn{display:inline-block;background:var(--ink);color:white!important;padding:11px 17px;border-radius:6px;text-decoration:none;margin-top:12px;font-size:14px}
-.list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 40px}.list div{padding:12px 0;border-bottom:1px solid var(--line)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-footer{padding:40px 0;color:var(--muted);font-size:14px}
-@media(max-width:700px){.links{display:none}.grid,.list,.two{grid-template-columns:1fr}.hero{padding:65px 0}section{padding:52px 0}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Sudiksha Mathur">
+  <meta name="description" content="Sudiksha Mathur — B.B.A. LL.B. (Hons.) student at the Institute of Law, Nirma University. Legal research, publications, academic work and campus involvement.">
+  <meta name="theme-color" content="#101c2c">
+  <title>Sudiksha Mathur | Legal Research & Academic Portfolio</title>
+  <style>
+    :root {
+      --navy: #101c2c;
+      --navy-soft: #192b40;
+      --ink: #202b38;
+      --muted: #657487;
+      --paper: #f6f8fb;
+      --white: #ffffff;
+      --line: #e2e8ef;
+      --teal: #187b78;
+      --teal-light: #e8f4f2;
+      --gold: #bd9454;
+      --shadow: 0 16px 40px rgba(16, 28, 44, .08);
+      --radius: 18px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid #70c4bd;
+      outline-offset: 3px;
+    }
+    .container { width: min(var(--max), calc(100% - 44px)); margin: 0 auto; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255,255,255,.94);
+      border-bottom: 1px solid rgba(226,232,239,.9);
+      backdrop-filter: blur(14px);
+    }
+    .nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      color: var(--navy);
+      text-decoration: none;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -.4px;
+      white-space: nowrap;
+    }
+    .nav-links { display: flex; align-items: center; gap: 23px; }
+    .nav-links a {
+      color: #526174;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover { color: var(--teal); }
+    .nav-cta {
+      padding: 9px 15px;
+      border-radius: 999px;
+      color: var(--white) !important;
+      background: var(--navy);
+    }
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: var(--navy);
+      padding: 8px 12px;
+      border-radius: 10px;
+      font: inherit;
+      font-weight: 650;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 82% 18%, rgba(24,123,120,.30), transparent 28%),
+        radial-gradient(circle at 12% 100%, rgba(189,148,84,.18), transparent 32%),
+        linear-gradient(135deg, #101c2c 0%, #172a40 58%, #183b47 100%);
+      padding: 92px 0 86px;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 360px;
+      height: 360px;
+      border: 1px solid rgba(255,255,255,.10);
+      border-radius: 50%;
+      right: -130px;
+      bottom: -220px;
+      box-shadow: 0 0 0 35px rgba(255,255,255,.025), 0 0 0 75px rgba(255,255,255,.02);
+    }
+    .hero-inner { position: relative; z-index: 1; max-width: 850px; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #b8ded9;
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: 2.1px;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--gold); }
+    h1 {
+      margin: 18px 0 12px;
+      color: var(--white);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(46px, 7vw, 78px);
+      font-weight: 500;
+      letter-spacing: -2.4px;
+      line-height: 1.04;
+    }
+    .hero-role {
+      margin: 0;
+      color: #e0e8ef;
+      font-size: clamp(17px, 2.2vw, 21px);
+      font-weight: 550;
+    }
+    .hero-copy {
+      max-width: 720px;
+      margin: 19px 0 27px;
+      color: #c0ccd8;
+      font-size: 16px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 45px;
+      padding: 11px 18px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { color: var(--navy); background: #fff; }
+    .button-outline { color: #fff; border-color: rgba(255,255,255,.35); background: transparent; }
+    .hero-tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 31px; }
+    .hero-tags span {
+      padding: 6px 11px;
+      border: 1px solid rgba(255,255,255,.17);
+      border-radius: 999px;
+      color: #d7e1e8;
+      background: rgba(255,255,255,.055);
+      font-size: 11px;
+      letter-spacing: .2px;
+    }
+
+    .quick-facts {
+      position: relative;
+      z-index: 2;
+      margin-top: -28px;
+    }
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+    .fact { padding: 19px 24px; }
+    .fact + .fact { border-left: 1px solid var(--line); }
+    .fact strong { display: block; color: var(--navy); font-size: 14px; }
+    .fact span { color: var(--muted); font-size: 12px; }
+
+    section { padding: 76px 0; }
+    section.alt { background: var(--paper); }
+    .section-head { max-width: 720px; margin-bottom: 30px; }
+    .section-kicker {
+      margin-bottom: 8px;
+      color: var(--teal);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin: 0;
+      color: var(--navy);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(30px, 4vw, 42px);
+      font-weight: 500;
+      letter-spacing: -.8px;
+      line-height: 1.2;
+    }
+    .section-intro { margin: 12px 0 0; color: var(--muted); font-size: 15px; }
+    .about-grid { display: grid; grid-template-columns: 1.3fr .7fr; gap: 42px; align-items: start; }
+    .about-copy p { margin: 0 0 14px; color: #526174; }
+    .interest-panel {
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+    }
+    .interest-panel h3 { margin: 0 0 15px; color: var(--navy); font: 700 17px Georgia, serif; }
+    .chip-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      padding: 7px 10px;
+      border-radius: 7px;
+      color: #315b60;
+      background: var(--teal-light);
+      font-size: 11px;
+      font-weight: 650;
+    }
+
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card {
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 6px 22px rgba(16,28,44,.035);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 13px;
+    }
+    .meta {
+      color: var(--teal);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+    }
+    .card h3 { margin: 0 0 10px; color: var(--navy); font: 700 20px/1.35 Georgia, "Times New Roman", serif; }
+    .card p { margin: 0 0 15px; color: var(--muted); font-size: 13px; }
+    .text-link {
+      display: inline-flex;
+      gap: 7px;
+      align-items: center;
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .text-link:hover { text-decoration: underline; }
+    .timeline { display: grid; gap: 15px; }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 25px;
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--white);
+    }
+    .timeline-date { color: var(--teal); font-size: 11px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; }
+    .timeline-item h3 { margin: 0 0 4px; color: var(--navy); font: 700 18px Georgia, serif; }
+    .timeline-item .sub { margin: 0 0 8px; color: #718095; font-size: 12px; font-weight: 650; }
+    .timeline-item p { margin: 0; color: #59697b; font-size: 13px; }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .detail-card {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+    }
+    .detail-card h3 { margin: 0 0 14px; color: var(--navy); font: 700 20px Georgia, serif; }
+    .detail-card ul { margin: 0; padding-left: 19px; color: #58687a; font-size: 13px; }
+    .detail-card li { margin: 0 0 8px; padding-left: 2px; }
+    .education-card { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: start; }
+    .education-card h3 { margin: 0 0 5px; color: var(--navy); font: 700 18px Georgia, serif; }
+    .education-card p { margin: 0; color: var(--muted); font-size: 13px; }
+    .year-pill { padding: 5px 9px; border-radius: 999px; color: #315b60; background: var(--teal-light); font-size: 10px; font-weight: 750; white-space: nowrap; }
+    .education-stack { display: grid; gap: 13px; }
+    .education-entry { padding: 19px 21px; border: 1px solid var(--line); border-radius: 13px; background: var(--white); }
+
+    .community-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 18px; }
+    .community-card { display: flex; gap: 15px; align-items: flex-start; padding: 23px; border: 1px solid var(--line); border-radius: 15px; background: var(--white); }
+    .community-icon {
+      display: grid; flex: 0 0 42px; width: 42px; height: 42px; place-items: center;
+      border-radius: 12px; color: var(--teal); background: var(--teal-light); font-size: 18px;
+    }
+    .community-card h3 { margin: 0 0 4px; color: var(--navy); font: 700 17px Georgia, serif; }
+    .community-card p { margin: 0; color: var(--muted); font-size: 12px; }
+
+    .contact-box {
+      display: flex; align-items: center; justify-content: space-between; gap: 30px;
+      padding: 34px; border-radius: 20px; color: var(--white);
+      background: linear-gradient(120deg, #14263a, #1b4b52);
+    }
+    .contact-box h2 { color: var(--white); }
+    .contact-box p { margin: 9px 0 0; color: #c4d1d8; font-size: 13px; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .contact-links a { padding: 10px 14px; border: 1px solid rgba(255,255,255,.3); border-radius: 8px; color: #fff; text-decoration: none; font-size: 12px; font-weight: 700; }
+    .contact-links a:hover { background: rgba(255,255,255,.1); }
+    footer { padding: 25px 0; color: #7a8797; font-size: 11px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+
+    @media (max-width: 820px) {
+      .nav-links { gap: 13px; }
+      .nav-links a { font-size: 11px; }
+      .about-grid { grid-template-columns: 1fr; gap: 22px; }
+      .timeline-item { grid-template-columns: 135px 1fr; }
+    }
+    @media (max-width: 650px) {
+      .container { width: min(var(--max), calc(100% - 32px)); }
+      .nav { min-height: 64px; }
+      .menu-toggle { display: inline-block; }
+      .nav-links {
+        display: none; position: absolute; top: 64px; left: 0; right: 0;
+        padding: 14px 20px 18px; border-bottom: 1px solid var(--line);
+        background: #fff; flex-direction: column; align-items: stretch; gap: 0;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 10px 4px; font-size: 13px; }
+      .nav-cta { text-align: center; margin-top: 5px; }
+      .hero { padding: 69px 0 66px; }
+      h1 { letter-spacing: -1.5px; }
+      .hero-copy { font-size: 14px; }
+      .facts-grid { grid-template-columns: 1fr; }
+      .fact { padding: 14px 18px; }
+      .fact + .fact { border-left: 0; border-top: 1px solid var(--line); }
+      section { padding: 57px 0; }
+      .cards, .two-col, .community-grid { grid-template-columns: 1fr; }
+      .timeline-item { grid-template-columns: 1fr; gap: 6px; padding: 19px; }
+      .contact-box { align-items: flex-start; flex-direction: column; padding: 25px; }
+      .education-card { grid-template-columns: 1fr; gap: 8px; }
+      .year-pill { justify-self: start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
 </head>
 <body>
-<nav><div class="wrap navin">
-<div class="brand">Sudiksha Mathur</div>
-<div class="links"><a href="#about">About</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#interests">Interests</a><a href="#achievements">Achievements</a><a href="#contact">Connect</a></div>
-</div></nav>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home">Sudiksha Mathur</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menu</button>
+      <nav class="nav-links" id="site-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Activities</a>
+        <a href="#community">Community</a>
+        <a class="nav-cta" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
 
-<header class="hero"><div class="wrap">
-<div class="eyebrow">Legal Research & Writing</div>
-<h1>Sudiksha Mathur</h1>
-<p><strong>BBA LL.B. (Hons.) Student · 1st Year</strong><br>Institute of Law, Nirma University, Ahmedabad, Gujarat</p>
-<p>Building expertise in legal research, legal writing, corporate law, constitutional law, technology law and data privacy.</p>
-<div>
-<span class="tag">Legal Research</span><span class="tag">Corporate Law</span><span class="tag">Constitutional Law</span><span class="tag">M&A</span><span class="tag">Data Privacy</span><span class="tag">Technology Law</span>
-</div>
-</div></header>
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="eyebrow">Legal Research · Writing · Academic Portfolio</div>
+        <h1>Sudiksha Mathur</h1>
+        <p class="hero-role">B.B.A. LL.B. (Hons.) Student · Institute of Law, Nirma University</p>
+        <p class="hero-copy">
+          Exploring the intersection of law, business and emerging technology through legal research,
+          writing and academic engagement. Interested in corporate law, constitutional principles,
+          data protection and the evolving role of law in society.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#publications">Explore publications <span aria-hidden="true">&nbsp;↗</span></a>
+          <a class="button button-outline" href="https://www.linkedin.com/in/sudiksha-mathur-007068406/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+        </div>
+        <div class="hero-tags" aria-label="Areas of interest">
+          <span>Legal Research</span><span>Case Law Analysis</span><span>Corporate Law</span>
+          <span>Company Law</span><span>Corporate Governance</span><span>Regulatory Compliance</span>
+        </div>
+      </div>
+    </section>
 
-<section id="about"><div class="wrap">
-<h2>About</h2>
-<p>Sudiksha Mathur is an first-year BBA LL.B. (Hons.) student at the Institute of Law, Nirma University. She has a strong academic background, leadership experience and a demonstrated interest in corporate law, constitutional law, technology law, data privacy and legal research.</p>
-<p>She is seeking opportunities in legal research, policy analysis and legal writing while building expertise in corporate compliance, emerging technologies and commercial law.</p>
-</div></section>
+    <div class="container quick-facts" aria-label="Profile highlights">
+      <div class="facts-grid">
+        <div class="fact"><strong>Institute of Law, Nirma University</strong><span>B.B.A. LL.B. (Hons.) · First Year</span></div>
+        <div class="fact"><strong>The Legal Quorum</strong><span>Legal Research Internship · August 2026</span></div>
+        <div class="fact"><strong>Three published works</strong><span>Legal articles and case analysis</span></div>
+      </div>
+    </div>
 
-<section id="publications"><div class="wrap">
-<h2>Legal Publications</h2>
-<p class="muted">Published legal research and case analysis.</p>
-<div class="grid">
-<div class="card"><div class="meta">The Legal Quorum · September 2026</div>
-<h3>Menstrual Health as a Fundamental Right: Recognising Menstrual Dignity under Article 21</h3>
-<p class="muted">An examination of menstrual health through constitutional principles including dignity, equality, privacy and access to education.</p>
-<a class="btn" href="https://thelegalquorum.com/menstrual-health-as-a-fundamental-right-recognising-menstrual-dignity-under-article-21/" target="_blank" rel="noopener">Read article →</a></div>
-<div class="card"><div class="meta">The Legal Quorum · September 2026</div>
-<h3>Marital Rape in India: Consent, Bodily Autonomy and Constitutional Rights</h3>
-<p class="muted">An analysis of consent, bodily autonomy, equality, dignity and constitutional rights in the context of marital rape in India.</p>
-<a class="btn" href="https://thelegalquorum.com/marital-rape-in-india-consent-bodily-autonomy-and-constitutional-rights/" target="_blank" rel="noopener">Read article →</a></div>
-<div class="card"><div class="meta">The Legal Quorum · September 2026</div>
-<h3>Case Summary: Deepika Singh v. Central Administrative Tribunal and Others, 2022 INSC 834</h3>
-<p class="muted">A case analysis of the Supreme Court decision and its relevance to contemporary constitutional and family-law questions.</p>
-<a class="btn" href="https://thelegalquorum.com/case-summary-deepika-singh-v-central-administrative-tribunal-and-others-2022-insc-834/" target="_blank" rel="noopener">Read case summary →</a></div>
-</div></div></section>
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Introduction</div>
+          <h2>About</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I am a first-year B.B.A. LL.B. (Hons.) student at the Institute of Law, Nirma University,
+              with a commerce background. I have qualified the CSEET and am currently pursuing the
+              Company Secretary Executive programme.
+            </p>
+            <p>
+              My academic interests include corporate and constitutional law, company law, corporate
+              governance, regulatory compliance, data protection and legal research. I enjoy examining
+              legal questions, analysing case law and communicating legal ideas through clear writing.
+            </p>
+            <p>
+              Alongside my academic work, I have been involved in student leadership and university
+              committees. I value opportunities to learn from others, contribute to collaborative
+              initiatives and develop a thoughtful understanding of how law operates in practice.
+            </p>
+          </div>
+          <aside class="interest-panel">
+            <h3>Areas of interest</h3>
+            <div class="chip-list">
+              <span class="chip">AI for Legal Research</span><span class="chip">Case Law Analysis</span>
+              <span class="chip">Corporate Law</span><span class="chip">Company Law</span>
+              <span class="chip">Corporate Governance</span><span class="chip">Regulatory Compliance</span>
+              <span class="chip">Legal Research</span><span class="chip">Legal Writing</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-<section id="education"><div class="wrap">
-<h2>Education</h2>
-<div class="card"><h3>Institute of Law, Nirma University</h3><p><strong>BBA LL.B. (Hons.) · 1st Year</strong> · 2026–2031</p></div><br>
-<div class="two">
-<div class="card"><h3>Springfield School</h3><p><strong>ISC Class XII (Commerce)</strong> · 2025<br>86.25% Best of 4 as per ISC board result calculation rules.</p></div>
-<div class="card"><h3>Springfield School</h3><p><strong>ICSE Class X</strong> · 2023<br>93.80% Best of 5 as per ISC board result calculation rules.</p><p><strong>Academic Distinction:</strong> 100/100 in Commercial Studies in the ICSE Class X Board Examination.</p></div>
-</div></div></section>
+    <section class="alt" id="publications">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Selected writing</div>
+          <h2>Legal Publications</h2>
+          <p class="section-intro">Articles and case analysis published by <em>The Legal Quorum</em>. Select a title to read the original publication.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-top"><span class="meta">The Legal Quorum</span></div>
+            <h3>Menstrual Health as a Fundamental Right: Recognising Menstrual Dignity under Article 21</h3>
+            <p>An examination of menstrual health through constitutional principles including dignity, equality, privacy and access to education.</p>
+            <a class="text-link" href="https://thelegalquorum.com/menstrual-health-as-a-fundamental-right-recognising-menstrual-dignity-under-article-21/" target="_blank" rel="noopener noreferrer">Read article <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="meta">The Legal Quorum</span></div>
+            <h3>Marital Rape in India: Consent, Bodily Autonomy and Constitutional Rights</h3>
+            <p>An analysis of consent, bodily autonomy, equality, dignity and constitutional rights in the context of marital rape in India.</p>
+            <a class="text-link" href="https://thelegalquorum.com/marital-rape-in-india-consent-bodily-autonomy-and-constitutional-rights/" target="_blank" rel="noopener noreferrer">Read article <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="meta">The Legal Quorum</span></div>
+            <h3>Case Summary: Deepika Singh v. Central Administrative Tribunal and Others, 2022 INSC 834</h3>
+            <p>A case analysis of the Supreme Court decision and its relevance to contemporary constitutional and family-law questions.</p>
+            <a class="text-link" href="https://thelegalquorum.com/case-summary-deepika-singh-v-central-administrative-tribunal-and-others-2022-insc-834/" target="_blank" rel="noopener noreferrer">Read case summary <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section><div class="wrap">
-<h2>Professional Qualifications & Certifications</h2>
-<div class="list">
-<div><strong>CSEET</strong><br><span class="muted">Company Secretary Executive Entrance Test · June 2026 · 269 marks</span></div>
-<div><strong>Digital Personal Data Protection Act, 2023</strong><br><span class="muted">DPDPA.com · 94% · June 2026</span></div>
-<div><strong>Deloitte Cyber Job Simulation</strong><br><span class="muted">Forage · Cyber risk, security controls, incident analysis and business problem-solving</span></div>
-<div><strong>Tata Cybersecurity Analyst Job Simulation</strong><br><span class="muted">Forage · IAM, strategy assessment and platform integration</span></div>
-<div><strong>Foundations for Legal Education</strong><br><span class="muted">National Law School of India University (NLSIU), Bangalore · June 2024</span></div>
-</div></div></section>
+    <section id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Practical experience</div>
+          <h2>Experience & Campus Involvement</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">August 2026 · Remote</div>
+            <div>
+              <h3>Legal Research Intern</h3>
+              <p class="sub">The Legal Quorum</p>
+              <p>Conducted legal research on varied legal issues, analysed relevant case law, and prepared legal articles and case summaries. Several submissions were published. Received a Letter of Recommendation recognising research, writing, analytical skills and professional conduct.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">October 2026–Present</div>
+            <div>
+              <h3>Committee Member</h3>
+              <p class="sub">Centre for Corporate Law Studies (CCLS) · Institute of Law, Nirma University</p>
+              <p>Engaging with academic and professional activities relating to corporate law, business regulation and contemporary legal developments.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">September 2026–Present</div>
+            <div>
+              <h3>Committee Member</h3>
+              <p class="sub">Council for Entrepreneurship, Finance and Management (CEFM) · Institute of Law, Nirma University</p>
+              <p>Building interdisciplinary understanding of entrepreneurship, finance and management while developing teamwork and organisational skills.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section id="achievements"><div class="wrap">
-<h2>Academic Achievements & Leadership</h2>
-<div class="two">
-<div class="card"><h3>Academic Achievements</h3>
-<ul><li>Top 100 – CMA National Youth Commerce Olympiad (2024).</li><li>Gold Medal – SOF International Commerce Olympiad (2024).</li><li>Silver & Bronze Medals – SOF National Science Olympiad (2014) & English Olympiad (2018).</li><li>Certificate of Achievement – Rajasthan Patrika Igniters, Class XII Academic Excellence (2025).</li></ul></div>
-<div class="card"><h3>Leadership & Positions</h3>
-<ul><li>First Prize – Strategic Presentation Competition, Springfield School (2022–23).</li><li>Represented Rajasthan at the ASISC North West Regional Declamation Competition, Senior Category, Ahmedabad (2023).</li><li>Head, Literary Club – Springfield School (2024–25).</li><li>Member, Student Council – Springfield School (2022–25).</li><li>School Prefect – Springfield School (2022–23).</li></ul></div>
-</div></div></section>
+    <section class="alt" id="education">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Academic background</div>
+          <h2>Education & Qualifications</h2>
+        </div>
+        <div class="education-stack">
+          <article class="education-entry education-card">
+            <div><h3>Institute of Law, Nirma University</h3><p>B.B.A. LL.B. (Hons.) · First Year · Ahmedabad</p></div>
+            <span class="year-pill">2026–Present</span>
+          </article>
+          <article class="education-entry education-card">
+            <div><h3>The Institute of Company Secretaries of India (ICSI)</h3><p>CSEET qualified · Currently pursuing CS Executive</p></div>
+            <span class="year-pill">June 2026</span>
+          </article>
+          <article class="education-entry education-card">
+            <div><h3>National Law School of India University (NLSIU)</h3><p>Certificate in Foundations for Legal Education</p></div>
+            <span class="year-pill">2024</span>
+          </article>
+          <article class="education-entry education-card">
+            <div><h3>Springfield School, Jaipur</h3><p>ISC Class XII · Commerce</p></div>
+            <span class="year-pill">2025</span>
+          </article>
+          <article class="education-entry education-card">
+            <div><h3>Springfield School, Jaipur</h3><p>ICSE Class X</p></div>
+            <span class="year-pill">2023</span>
+          </article>
+        </div>
+        <div style="height:18px"></div>
+        <div class="section-head" style="margin-bottom:18px">
+          <div class="section-kicker">Learning & development</div>
+          <h2 style="font-size:27px">Certifications & Academic Learning</h2>
+          <p class="section-intro">Selected learning experiences listed on my LinkedIn profile.</p>
+        </div>
+        <div class="two-col">
+          <div class="detail-card">
+            <h3>Law & Professional Learning</h3>
+            <ul>
+              <li>Foundations for Legal Education — National Law School of India University (NLSIU), Bengaluru.</li>
+              <li>Digital Personal Data Protection Act, 2023.</li>
+              <li>Navigating Law — National Legal Careers Bootcamp by NLU Odisha.</li>
+              <li>GCSEL Online Expert Lecture Series on Sports Law & Contemporary Challenges.</li>
+              <li>Commercial Contract Management & Drafting of Contracts — The Institute of Company Secretaries of India (ICSI).</li>
+              <li>Online quizzes on Fundamental Rights, Contract Law and Torts.</li>
+            </ul>
+          </div>
+          <div class="detail-card">
+            <h3>Additional Learning</h3>
+            <ul>
+              <li>Deloitte Australia — Cyber Job Simulation.</li>
+            </ul>
+            <p class="sub" style="margin-top:12px">These items are presented as listed on LinkedIn; supporting certificate files can be added later if desired.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section id="interests"><div class="wrap">
-<h2>Research Interests & Skills</h2>
-<div class="list">
-<div>Corporate Law</div><div>Mergers & Acquisitions</div><div>Constitutional Law</div><div>Data Protection & Privacy</div><div>Technology Law</div><div>Cyber Law</div><div>AI & Law</div><div>Intellectual Property</div><div>Arbitration</div><div>Commercial Contracts</div><div>Legal Research</div><div>Legal Writing</div><div>Case Analysis</div><div>Statutory Interpretation</div><div>Analytical Reasoning</div><div>Microsoft Word · Excel · PowerPoint · Google Workspace · Canva</div>
-</div></div></section>
+    <section id="achievements">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Recognition & participation</div>
+          <h2>Achievements & Leadership</h2>
+        </div>
+        <div class="two-col">
+          <div class="detail-card">
+            <h3>Academic Achievements</h3>
+            <ul>
+              <li>Gold Medal — SOF International Commerce Olympiad (2024).</li>
+              <li>Top 100 — CMA National Youth Olympiad (2024).</li>
+              <li>Bronze Medal — SOF International English Olympiad (2018), 3rd position.</li>
+              <li>Silver Medal — SOF National Science Olympiad (2014), 2nd position.</li>
+            </ul>
+          </div>
+          <div class="detail-card">
+            <h3>School Leadership & Activities</h3>
+            <ul>
+              <li>Student Council Member — Springfield School (April 2024–April 2025); organised and supervised school events.</li>
+              <li>Head of the Literary Club — Springfield School (April 2023–March 2024); participated in debates, declamations, annual functions and cultural activities.</li>
+              <li>School Prefect — Springfield School (April 2022–March 2023).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section><div class="wrap">
-<h2>Community Engagement</h2>
-<div class="two"><div class="card"><h3>Robin Hood Army</h3><p>Community service volunteer.</p></div><div class="card"><h3>Indian Dog Bazaar Society</h3><p>Animal rescue, adoption and welfare volunteer.</p></div></div>
-</div></section>
+    <section class="alt" id="community">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Beyond academics</div>
+          <h2>Community Engagement</h2>
+          <p class="section-intro">Community involvement and volunteering affiliations.</p>
+        </div>
+        <div class="community-grid">
+          <article class="community-card">
+            <div class="community-icon" aria-hidden="true">♡</div>
+            <div><h3>Robin Hood Army</h3><p>Community service volunteer.</p></div>
+          </article>
+          <article class="community-card">
+            <div class="community-icon" aria-hidden="true">✦</div>
+            <div><h3>Indian Dog Bazaar Society</h3><p>Animal rescue, adoption and welfare volunteer.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section id="contact"><div class="wrap">
-<h2>Connect</h2>
-<p><strong>Email:</strong> <a href="mailto:sudikshamathur25@gmail.com">sudikshamathur25@gmail.com</a></p>
-<p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sudiksha-mathur-007068406/" target="_blank" rel="noopener">Sudiksha Mathur</a></p>
-<p class="muted">Languages: English (Professional) · Hindi (Native)</p>
-</div></section>
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <div class="section-kicker" style="color:#b8ded9">Connect</div>
+            <h2>Let’s connect</h2>
+            <p>Open to connecting with legal professionals, mentors, academicians and fellow students.</p>
+            <p style="margin-top:8px">Language: English (Professional Working Proficiency)</p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:sudikshamathur25@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/sudiksha-mathur-007068406/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/sudikshamathur25" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<footer><div class="wrap">© 2026 Sudiksha Mathur · Legal Research & Publications</div></footer>
-</body></html>
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Sudiksha Mathur · Legal Research & Academic Portfolio</span>
+      <span>Designed as a personal academic portfolio.</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const menu = document.querySelector("#site-links");
+    menuButton.addEventListener("click", () => {
+      const isOpen = menu.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+    menu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        menu.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+</body>
+</html>
